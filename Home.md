@@ -4,5 +4,6 @@ step1:check git version(git --version)
 Step2:create a folder/directory and open it in cmd
       once it is opened give the command(git init) .this command will create a directory called .git inside the respective directory
 ![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/dec28f18-8bb2-4089-9259-c9858d7e8a53)
+!step3:create a text file 
 
 
