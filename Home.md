@@ -17,6 +17,9 @@ Step 8: enter the command (git push -u origin main) .now the local repository is
 
 Step 9:
 ![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/d84e8699-4077-460f-a4a6-449be3604917)
+Step 10:
+![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/c1ae2e13-321e-46c5-bd85-7665b80d4f01)
+
 
  
 
