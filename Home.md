@@ -14,6 +14,10 @@ Step 6:enter the command git branch -M main,so that the branch name is renamed t
 Step 7:enter the command (git remote add origin https://github.com/reshmasridhar/21ITR087.git) this command specifies that whenever a file is pushed it should be pushed to this particular repository.
 Step 8: enter the command (git push -u origin main) .now the local repository is pushed to remote repository.
 ![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/0cbd3fe6-8cab-4f2b-90fc-0e8bd556166d)
+
+Step 9:
+![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/d84e8699-4077-460f-a4a6-449be3604917)
+
  
 
 
