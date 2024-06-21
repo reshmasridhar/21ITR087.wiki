@@ -2,16 +2,16 @@ Welcome to the 21ITR087 wiki!
 
 ***
 
-**step1:**check git version(git --version)  
+step1:check git version(git --version)  
 
 ![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/a7836350-124e-43c9-bb88-768b206dbfae)  
 
-**Step2:**create a folder/directory and open it in cmd
+Step2:create a folder/directory and open it in cmd
       once it is opened give the command(git init) .this command will create a directory called .git inside the respective directory  
 
 ![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/dec28f18-8bb2-4089-9259-c9858d7e8a53)  
 
-**step3:**create a text file,then enter the command(git add .\textfilename.txt) in the cmd.This command adds the text file to the stagging area.  
+step3:create a text file,then enter the command(git add .\textfilename.txt) in the cmd.This command adds the text file to the stagging area.  
 
 ![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/d153cc37-a415-4909-8d8c-cbfc1a20f9c3)  
 
@@ -47,7 +47,15 @@ Step 12:once the file is pushed it will ask for a review
   
 ![Screenshot 2024-06-20 223306](https://github.com/reshmasridhar/21ITR087/assets/118598698/027793a4-32ab-48f1-88ec-6d64f1143175)
 Step 13:Add collaborator  
-![Screenshot 2024-06-20 224133](https://github.com/reshmasridhar/21ITR087/assets/118598698/ed76fe2d-2322-42cf-9619-5c7f16d5be9e)
+![Screenshot 2024-06-20 224133](https://github.com/reshmasridhar/21ITR087/assets/118598698/ed76fe2d-2322-42cf-9619-5c7f16d5be9e)  
+step 14:Add reviewer   
+
+![Screenshot 2024-06-21 085055](https://github.com/reshmasridhar/21ITR087/assets/118598698/0208d302-9a91-4142-96b5-c54900ddd267)
+Step 15: once they reviewed and approved this pull request your new branch is successfully merged with the main branch
+![Screenshot 2024-06-21 090059](https://github.com/reshmasridhar/21ITR087/assets/118598698/30707d6b-5385-4e63-9778-f1fdf0dd4a8d)
+  
+
+
    
 
 
