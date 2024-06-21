@@ -42,7 +42,14 @@ Step 10:without directly editing the main branch we can create a new branch name
   
 Step 11:update the text file and save the file. Then run the following commands to add and push the file in that branch  
    
-![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/9875498e-9bcc-47ad-ae1a-77f4e1e7cc01)
+![image](https://github.com/reshmasridhar/21ITR087/assets/118598698/9875498e-9bcc-47ad-ae1a-77f4e1e7cc01)  
+Step 12:once the file is pushed it will ask for a review  
+  
+![Screenshot 2024-06-20 223306](https://github.com/reshmasridhar/21ITR087/assets/118598698/027793a4-32ab-48f1-88ec-6d64f1143175)
+Step 13:Add collaborator  
+![Screenshot 2024-06-20 224133](https://github.com/reshmasridhar/21ITR087/assets/118598698/ed76fe2d-2322-42cf-9619-5c7f16d5be9e)
+   
+
 
 
 
